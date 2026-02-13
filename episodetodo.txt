@@ -1,0 +1,68 @@
+todo app backend fields 
+------------------------------------------------------------
+
+Todo.java
+
+Long id
+String task
+String description
+Boolean isStarted
+boolaen isCompleted
+Boolean isGoingon
+
+--------------------------------------------------------------
+CompletedTodo.java
+
+Long id
+Long taskid
+String task,
+String Description
+----------------------------------------------------------------
+
+TodoService.java
+
+TodoRepository repo
+
+
+getAllTodo()(List<Todo>)
+
+getsingleTodo(id)(Todo)
+
+createTodo(Todo tod)(Todo)
+
+updateTodo (id,tod)(Todo)
+
+updateCompletedtodo(id, todo)(void)
+
+getCompletedTodos()(List<CompletedTodo>)
+
+deletetodo(id)()
+
+deleteCompletedTodo(id)()
+
+----------------------------------------------------------------------
+
+TodoController.java
+
+TodoService service;
+
+RequestMapping(/todos)
+
+List<Todo> getAll().
+
+Todo getOne(id)(/{id})
+
+void create(RequestBody Todo tod)()
+
+Todo update(id)(/id)	
+
+String Delete(id)(/id)
+
+List<CompletedTodo> getAll CompleetedTodos()(/completedtodos)
+
+String deleteCompletedtodos(id) (/completedtodos/id) 
+
+
+
+
+
